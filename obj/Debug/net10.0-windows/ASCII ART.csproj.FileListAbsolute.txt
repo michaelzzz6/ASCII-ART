@@ -1,0 +1,16 @@
+C:\Users\Quish\source\repos\ASCII ART\ASCII ART\bin\Debug\net10.0-windows\ASCII ART.exe
+C:\Users\Quish\source\repos\ASCII ART\ASCII ART\bin\Debug\net10.0-windows\ASCII ART.deps.json
+C:\Users\Quish\source\repos\ASCII ART\ASCII ART\bin\Debug\net10.0-windows\ASCII ART.runtimeconfig.json
+C:\Users\Quish\source\repos\ASCII ART\ASCII ART\bin\Debug\net10.0-windows\ASCII ART.dll
+C:\Users\Quish\source\repos\ASCII ART\ASCII ART\bin\Debug\net10.0-windows\ASCII ART.pdb
+C:\Users\Quish\source\repos\ASCII ART\ASCII ART\obj\Debug\net10.0-windows\ASCII_ART.Form1.resources
+C:\Users\Quish\source\repos\ASCII ART\ASCII ART\obj\Debug\net10.0-windows\ASCII ART.csproj.GenerateResource.cache
+C:\Users\Quish\source\repos\ASCII ART\ASCII ART\obj\Debug\net10.0-windows\ASCII ART.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Quish\source\repos\ASCII ART\ASCII ART\obj\Debug\net10.0-windows\ASCII ART.AssemblyInfoInputs.cache
+C:\Users\Quish\source\repos\ASCII ART\ASCII ART\obj\Debug\net10.0-windows\ASCII ART.AssemblyInfo.cs
+C:\Users\Quish\source\repos\ASCII ART\ASCII ART\obj\Debug\net10.0-windows\ASCII ART.csproj.CoreCompileInputs.cache
+C:\Users\Quish\source\repos\ASCII ART\ASCII ART\obj\Debug\net10.0-windows\ASCII ART.dll
+C:\Users\Quish\source\repos\ASCII ART\ASCII ART\obj\Debug\net10.0-windows\refint\ASCII ART.dll
+C:\Users\Quish\source\repos\ASCII ART\ASCII ART\obj\Debug\net10.0-windows\ASCII ART.pdb
+C:\Users\Quish\source\repos\ASCII ART\ASCII ART\obj\Debug\net10.0-windows\ASCII ART.genruntimeconfig.cache
+C:\Users\Quish\source\repos\ASCII ART\ASCII ART\obj\Debug\net10.0-windows\ref\ASCII ART.dll
